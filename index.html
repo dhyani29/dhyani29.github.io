@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Dhyani Patel — Computer Engineering student interested in Artificial Intelligence and Machine Learning." />
+  <title>Dhyani Patel | AI & ML Portfolio</title>
+  <style>
+    :root{--bg:#0b1020;--panel:#121a2e;--text:#edf2ff;--muted:#a9b5ce;--accent:#7c9cff;--accent2:#63e6be;--line:rgba(255,255,255,.1)}
+    *{box-sizing:border-box} html{scroll-behavior:smooth}
+    body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:radial-gradient(circle at 80% 0%,#1a2850 0,transparent 35%),var(--bg);color:var(--text);line-height:1.65}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1080px,90%);margin:auto}
+    header{position:sticky;top:0;z-index:5;background:rgba(11,16,32,.85);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+    nav{height:70px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .logo{font-weight:800;letter-spacing:.3px}.logo span{color:var(--accent)}
+    .links{display:flex;gap:22px;color:var(--muted);font-size:.92rem}.links a:hover{color:white}
+    .hero{padding:100px 0 78px;display:grid;grid-template-columns:1.5fr .8fr;align-items:center;gap:55px}
+    .eyebrow{color:var(--accent2);font-weight:700;letter-spacing:2px;text-transform:uppercase;font-size:.78rem}
+    h1{font-size:clamp(2.7rem,6vw,4.8rem);line-height:1.08;margin:15px 0 20px;letter-spacing:-2px}
+    h1 span{background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
+    .intro{color:var(--muted);font-size:1.1rem;max-width:650px}
+    .actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:28px}
+    .btn{display:inline-block;padding:11px 18px;border-radius:12px;background:linear-gradient(110deg,#6e8cff,#7b6cf6);font-weight:700}
+    .btn.alt{background:transparent;border:1px solid var(--line)}
+    .profile-card{background:linear-gradient(145deg,rgba(124,156,255,.18),rgba(99,230,190,.07));border:1px solid var(--line);border-radius:25px;padding:30px;box-shadow:0 20px 70px rgba(0,0,0,.22)}
+    .avatar{height:150px;width:150px;border-radius:50%;margin:0 auto 20px;display:grid;place-items:center;background:linear-gradient(135deg,#7c9cff,#63e6be);color:#10182c;font-size:3rem;font-weight:900}
+    .profile-card h2{text-align:center;margin:0}.profile-card p{text-align:center;color:var(--muted);margin:5px 0 0}
+    section{padding:55px 0}.section-title{font-size:2rem;margin:0 0 9px}.sub{color:var(--muted);margin:0 0 25px}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+    .card{background:var(--panel);border:1px solid var(--line);border-radius:17px;padding:22px}
+    .card h3{margin:0 0 8px}.card p{color:var(--muted);margin:0}
+    .taglist{display:flex;gap:9px;flex-wrap:wrap}.tag{border:1px solid rgba(124,156,255,.3);background:rgba(124,156,255,.09);padding:7px 12px;border-radius:30px;color:#dce5ff;font-size:.9rem}
+    .timeline{border-left:2px solid var(--accent);padding-left:20px;margin-left:7px}
+    .timeline .card{margin-bottom:14px}
+    .project-note{font-size:.88rem;color:#d7c78d!important;margin-top:12px!important}
+    .contact{display:flex;justify-content:space-between;align-items:center;gap:25px;flex-wrap:wrap;background:linear-gradient(120deg,rgba(124,156,255,.16),rgba(99,230,190,.08));border:1px solid var(--line);border-radius:22px;padding:28px}
+    footer{border-top:1px solid var(--line);padding:25px 0;color:var(--muted);font-size:.9rem}
+    @media(max-width:760px){.hero{grid-template-columns:1fr;padding:65px 0 45px;gap:35px}.profile-card{max-width:380px}.grid{grid-template-columns:1fr}.links{gap:12px;font-size:.8rem}.links a:nth-child(2){display:none}h1{letter-spacing:-1px}}
+  </style>
+</head>
+<body>
+<header><nav class="wrap">
+  <a class="logo" href="#home">Dhyani<span>.</span></a>
+  <div class="links"><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#education">Education</a><a href="#contact">Contact</a></div>
+</nav></header>
+<main id="home" class="wrap">
+  <div class="hero">
+    <div>
+      <div class="eyebrow">Computer Engineering Student · AI & ML Enthusiast</div>
+      <h1>Hi, I'm <span>Dhyani Patel.</span></h1>
+      <p class="intro">I’m an aspiring AI and Machine Learning professional pursuing a Bachelor of Engineering in Computer Engineering. I enjoy learning how data and intelligent systems can solve real-world problems, and I’m looking for opportunities to grow through practical projects and an internship.</p>
+      <div class="actions">
+        <a class="btn" href="#projects">Explore my work</a>
+        <a class="btn alt" href="#contact">Get in touch</a>
+      </div>
+    </div>
+    <aside class="profile-card">
+      <div class="avatar">DP</div>
+      <h2>Dhyani Patel</h2>
+      <p>AI / ML Internship Aspirant</p>
+    </aside>
+  </div>
+
+  <section id="about">
+    <h2 class="section-title">About Me</h2>
+    <p class="sub">Curious learner focused on building a strong foundation in AI and Machine Learning.</p>
+    <div class="card"><p>I am currently pursuing Computer Engineering at GIDC Degree Engineering College, with an expected graduation year of 2027. I’m developing my skills in Python, data analytics and machine learning, and I’m eager to apply what I learn to meaningful projects in a collaborative environment.</p></div>
+  </section>
+
+  <section id="skills">
+    <h2 class="section-title">Technical Skills</h2>
+    <p class="sub">Skills and tools I’m learning and building with.</p>
+    <div class="taglist">
+      <span class="tag">Python</span><span class="tag">Machine Learning</span><span class="tag">Data Analytics</span><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">Git & GitHub</span><span class="tag">Google Colab</span>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2 class="section-title">Projects</h2>
+    <p class="sub">Add your verified project details below before sharing this portfolio with recruiters.</p>
+    <div class="grid">
+      <article class="card"><h3>Data Analytics with Python</h3><p>Describe the dataset, analysis steps, visualisations and key findings from your project.</p><p class="project-note">Replace this description with your completed project details and repository link.</p></article>
+      <article class="card"><h3>Machine Learning Project</h3><p>Explain the problem, algorithm or model used, evaluation method and result.</p><p class="project-note">Add your actual model, accuracy or outcome only after verifying it.</p></article>
+      <article class="card"><h3>More Projects</h3><p>Showcase another academic or personal project that demonstrates your programming and problem-solving skills.</p><p class="project-note">Add a project title, short summary and GitHub link.</p></article>
+    </div>
+  </section>
+
+  <section id="education">
+    <h2 class="section-title">Education</h2>
+    <div class="timeline">
+      <div class="card"><h3>Bachelor of Engineering — Computer Engineering</h3><p>GIDC Degree Engineering College · Expected 2027</p><p style="margin-top:8px">Current CGPA: 7.62</p></div>
+    </div>
+  </section>
+
+  <section id="certifications">
+    <h2 class="section-title">Certifications</h2>
+    <p class="sub">List only certificates you have completed. Add the certificate name, issuing organisation, date and credential link.</p>
+    <div class="card"><p>Certification details can be added here as you complete relevant AI, ML and Python courses.</p></div>
+  </section>
+
+  <section id="contact">
+    <div class="contact">
+      <div><h2 class="section-title">Let’s connect</h2><p class="sub" style="margin-bottom:0">Open to AI/ML internship opportunities and learning collaborations.</p></div>
+      <div class="actions" style="margin:0">
+        <a class="btn" href="mailto:pateldhyani2995@gmail.com">Email me</a>
+        <a class="btn alt" href="https://www.linkedin.com/in/dhyani-patel-973091413" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn alt" href="https://github.com/dhyani29" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap">© <span id="year"></span> Dhyani Patel · Built with curiosity and a passion for AI & ML.</div></footer>
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
